@@ -12,8 +12,6 @@ Using the `expand` subcommand, a user can retrieve CAZyme protein sequence data 
 
 `cazy_webscraper` can recover specified CAZy Classes and/or CAZy families, and these queries can be filtered by taxonomy at Kingdoms, genus, species or strain level. Successive CAZy queries can be collated into a single local database. A log of each query is recorded in the database for transparency, reproducibility and shareablity.
 
-## Wiki Pages
-
 ## Citation
 
 If you use `cazy_webscraper, please cite the following publication:
