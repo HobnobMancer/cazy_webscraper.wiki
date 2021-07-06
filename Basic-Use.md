@@ -5,6 +5,9 @@ To get help in the terminal for `cazy_webscraper` use:
 ```bash
 cazy_webscraper -h
 ```
+## Documentation
+
+Please see the [full documentation at ReadTheDocs](https://cazy-webscraper.readthedocs.io/en/latest/?badge=latest).
 
 ## Command line arguments and operation
 
